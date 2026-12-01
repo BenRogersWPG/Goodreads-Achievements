@@ -426,24 +426,24 @@ Spring into new achievements to keep your reading year on track!
   <td>Read at least one book in the month of November</td>
 </tr>
 <tr>
-  <td><img src="Media/Badges/empty/empty.webp" alt="December Reader Achievement badge" title="December Reader" width="200" loading="lazy"></td>
+  <td><img src="Media/Badges/december-reader-2026/december-reader-2026.webp" alt="December Reader Achievement badge" title="December Reader" width="200" loading="lazy"></td>
   <td>December Reader</td>
   <td>Read at least one book in the month of December</td>
 </tr>
 <tr>
-  <td><img src="Media/Badges/empty/empty.webp" alt="Grand Slam Achievement badge" title="Grand Slam" width="200" loading="lazy"></td>
+  <td><img src="Media/Badges/grand-slam-2026/grand-slam-2026.webp" alt="Grand Slam Achievement badge" title="Grand Slam" width="200" loading="lazy"></td>
   <td>Grand Slam</td>
   <td>Complete the set! Collect this achievement by finishing a book every month of the year.</td>
 </tr>
 <tr>
   <td><img src="Media/Badges/empty/empty.webp" alt="Nailed It Achievement badge" title="Nailed It" width="200" loading="lazy"></td>
   <td>Nailed It</td>
-  <td>Collect this achievement by setting and reaching your reading goal. Eligible to collect starting on 01/07/2026.</td>
+  <td>Collect this achievement by setting and reaching your reading goal. Eligible to collect starting on 12/17/2026.</td>
 </tr>
 <tr>
   <td><img src="Media/Badges/empty/empty.webp" alt="Stepped Up Achievement badge" title="Stepped Up" width="200" loading="lazy"></td>
   <td>Stepped Up</td>
-  <td>One up your best self by completing more books than last year. Eligible to collect starting 01/07/2026.</td>
+  <td>One up your best self by completing more books than last year. Eligible to collect starting 12/23/2026.</td>
 </tr>
 </table>
 </div>
