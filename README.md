@@ -117,7 +117,7 @@ Spring into new achievements to keep your reading year on track!
 |  <img src="Media/Badges/november-reader-2026/november-reader-2026.png" alt="November Reader" width="200"/>   | November Reader  |                                 Read at least one book in the month of November                                 |
 |  <img src="Media/Badges/december-reader-2026/december-reader-2026.png" alt="December Reader" width="200"/>   | December Reader  |                                 Read at least one book in the month of December                                 |
 |   <img src="Media/Badges/grand-slam-2026/grand-slam-2026.png" alt="Grand Slam" width="200"/>   |    Grand Slam    |             Complete the set! Collect this achievement by finishing a book every month of the year.             |
-|    <img src="Media/Badges/empty/empty.png" alt="Nailed It" width="200"/>     |    Nailed It     | Collect this achievement by setting and reaching your reading goal. Eligible to collect starting on 12/17/2026. |
+|    <img src="Media/Badges/nailed-it-2026/nailed-it-2026.png" alt="Nailed It" width="200"/>     |    Nailed It     | Collect this achievement by setting and reaching your reading goal. Eligible to collect starting on 12/17/2026. |
 |   <img src="Media/Badges/empty/empty.png" alt="Stepped Up" width="200"/>   |    Stepped Up    |     One up your best self by completing more books than last year. Eligible to collect starting 12/23/2026.       |
 
 <br>
