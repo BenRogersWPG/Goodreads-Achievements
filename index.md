@@ -436,7 +436,7 @@ Spring into new achievements to keep your reading year on track!
   <td>Complete the set! Collect this achievement by finishing a book every month of the year.</td>
 </tr>
 <tr>
-  <td><img src="Media/Badges/empty/empty.webp" alt="Nailed It Achievement badge" title="Nailed It" width="200" loading="lazy"></td>
+  <td><img src="Media/Badges/nailed-it-2026/nailed-it-2026.webp" alt="Nailed It Achievement badge" title="Nailed It" width="200" loading="lazy"></td>
   <td>Nailed It</td>
   <td>Collect this achievement by setting and reaching your reading goal. Eligible to collect starting on 12/17/2026.</td>
 </tr>
