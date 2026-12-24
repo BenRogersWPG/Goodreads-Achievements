@@ -441,7 +441,7 @@ Spring into new achievements to keep your reading year on track!
   <td>Collect this achievement by setting and reaching your reading goal. Eligible to collect starting on 12/17/2026.</td>
 </tr>
 <tr>
-  <td><img src="Media/Badges/empty/empty.webp" alt="Stepped Up Achievement badge" title="Stepped Up" width="200" loading="lazy"></td>
+  <td><img src="Media/Badges/stepped-up-2026/stepped-up-2026.webp" alt="Stepped Up Achievement badge" title="Stepped Up" width="200" loading="lazy"></td>
   <td>Stepped Up</td>
   <td>One up your best self by completing more books than last year. Eligible to collect starting 12/23/2026.</td>
 </tr>
